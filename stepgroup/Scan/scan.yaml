@@ -1,0 +1,18 @@
+template:
+  group:
+    steps:
+      - template:
+          uses: SCA
+          ref: main
+        name: SCA
+        id: SCA
+      - template:
+          uses: SAST
+          ref: main
+        name: SAST
+        id: SAST
+      - template:
+          uses: Secret_scan
+          ref: main
+        name: Secrets scan
+        id: Secrets_scan

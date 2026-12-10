@@ -1,0 +1,8 @@
+template:
+  group:
+    steps:
+      - name: Secret
+        id: Secret
+        template:
+          uses: Secret_scan
+          ref: main

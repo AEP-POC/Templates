@@ -4,3 +4,6 @@ template:
     id: secret_scan
     sto:
       uses: gitleaksStep
+      with:
+        cli_flags: --source . --no-git --redact
+        severity: critical

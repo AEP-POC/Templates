@@ -1,8 +1,8 @@
 template:
   stage:
     steps:
-      - name: scan
-        id: scan
-        template:
-          uses: Scan
+      - template:
+          uses: test_sec_scan_step_group
           ref: main
+        name: test-scan
+        id: test_scan

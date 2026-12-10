@@ -1,0 +1,8 @@
+template:
+  pipeline:
+    stages:
+      - name: Build template
+        id: Build_template
+        template:
+          uses: Build
+          ref: main

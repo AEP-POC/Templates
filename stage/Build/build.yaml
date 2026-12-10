@@ -1,0 +1,8 @@
+template:
+  stage:
+    steps:
+      - name: scan
+        id: scan
+        template:
+          uses: Scan
+          ref: main

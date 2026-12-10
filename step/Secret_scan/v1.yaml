@@ -1,0 +1,6 @@
+template:
+  step:
+    name: secret_scan
+    id: secret_scan
+    sto:
+      uses: gitleaksStep

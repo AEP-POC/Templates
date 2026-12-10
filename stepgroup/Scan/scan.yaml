@@ -16,3 +16,5 @@ template:
           ref: main
         name: Secrets scan
         id: Secrets_scan
+  name: Security_scan
+  id: Security_scan

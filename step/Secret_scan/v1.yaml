@@ -1,4 +1,6 @@
 template:
   step:
-    run:
-      script: gitleaks detect --source . --no-git --redact
+    name: Secret scan
+    id: Secret_scan
+    sto:
+      uses: gitleaksStep

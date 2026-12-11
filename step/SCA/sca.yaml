@@ -1,4 +1,4 @@
 template:
   step:
-    run:
-      script: trivy fs --scanners vuln .
+    sto:
+      uses: aquaTrivyStep

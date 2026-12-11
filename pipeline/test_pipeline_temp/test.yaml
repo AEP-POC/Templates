@@ -1,6 +1,0 @@
-template:
-  pipeline:
-    stages:
-      - template:
-          uses: Build
-          ref: main

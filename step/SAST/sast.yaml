@@ -1,4 +1,6 @@
 template:
   step:
-    run:
-      script: semgrep scan --config auto --error .
+    name: SAST
+    id: SAST
+    sto:
+      uses: semgrepStep

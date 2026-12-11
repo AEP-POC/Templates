@@ -1,8 +1,0 @@
-template:
-  stage:
-    steps:
-      - template:
-          uses: test_sec_scan_step_group
-          ref: main
-        name: test-scan
-        id: test_scan

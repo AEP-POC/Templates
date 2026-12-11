@@ -1,8 +1,0 @@
-template:
-  stage:
-    steps:
-      - name: Sec_scan
-        id: Sec_scan
-        template:
-          uses: Sec_scan
-          ref: main

@@ -1,6 +1,4 @@
 template:
   step:
-    name: SCA
-    id: SCA
-    sto:
-      uses: aquaTrivyStep
+    run:
+      script: trivy fs --scanners vuln .

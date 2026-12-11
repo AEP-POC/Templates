@@ -1,9 +1,4 @@
 template:
   step:
-    name: secret_scan
-    id: secret_scan
-    sto:
-      uses: gitleaksStep
-      with:
-        cli_flags: --source . --no-git --redact
-        severity: critical
+    run:
+      script: gitleaks detect --source . --no-git --redact

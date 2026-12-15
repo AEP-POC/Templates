@@ -1,6 +1,0 @@
-template:
-  step:
-    name: SAST
-    id: SAST
-    sto:
-      uses: semgrepStep

@@ -1,4 +1,0 @@
-template:
-  step:
-    sto:
-      uses: aquaTrivyStep

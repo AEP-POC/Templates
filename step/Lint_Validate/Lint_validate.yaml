@@ -1,0 +1,8 @@
+template:
+  step:
+    run:
+      script: "set -eu\r
+
+        echo \"Running Lint & syntax check on branch: <+codebase.branch>\"\r
+
+        mvn -B validate"

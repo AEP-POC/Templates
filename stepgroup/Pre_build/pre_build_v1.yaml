@@ -18,3 +18,5 @@ template:
               template:
                 uses: Docker_File_scan
                 ref: main
+  name: Pre-build
+  id: Pre_build

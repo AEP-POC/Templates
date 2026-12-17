@@ -1,0 +1,6 @@
+template:
+  step:
+    name: SAST+SCA
+    id: SASTSCA
+    sto:
+      uses: harnessCodeStep

@@ -1,7 +1,7 @@
 pipeline:
   stages:
-    - name: Build and Validate
-      id: Build_and_Validate
+    - name: Build and Verify
+      id: Build_and_Verify
       template:
         uses: Build_stage
         ref: main

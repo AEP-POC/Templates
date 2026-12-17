@@ -1,0 +1,9 @@
+template:
+  step:
+    run:
+      script: "set -eu\r
+
+        echo \"Installing dependencies and compiling application...\"\r
+
+        mvn -B -DskipTests test-compile || echo \"WARN:
+        Dependency_install/test-compile failed, continuing to next step...\""

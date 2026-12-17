@@ -1,18 +1,20 @@
 template:
   group:
     steps:
-      - name: Lint
-        id: Lint
-        template:
-          uses: Lint_Validate
-          ref: main
-      - name: Secret scan
-        id: Secret_scan
-        template:
-          uses: Secret_scan
-          ref: main
-      - name: Docker file scan
-        id: Docker_file_scan
-        template:
-          uses: Docker_File_scan
-          ref: main
+      - parallel:
+          steps:
+            - name: Lint
+              id: Lint
+              template:
+                uses: Lint_Validate
+                ref: main
+            - name: Secret scan
+              id: Secret_scan
+              template:
+                uses: Secret_scan
+                ref: main
+            - name: Docker file scan
+              id: Docker_file_scan
+              template:
+                uses: Docker_File_scan
+                ref: main

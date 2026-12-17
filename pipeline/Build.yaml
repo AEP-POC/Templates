@@ -1,25 +1,7 @@
 pipeline:
   stages:
-    - steps:
-        - name: Pre-build
-          id: Pre_build
-          template:
-            uses: Pre_build
-            ref: main
-        - name: Dependency install
-          id: Dependency_install
-          template:
-            uses: Dependency_install
-            ref: main
-        - name: Unit test
-          id: Unit_test
-          template:
-            uses: Unit_test
-            ref: main
-        - name: Security scan
-          id: Security_scan
-          template:
-            uses: Security_scan
-            ref: main
-      name: Build and Verify
-      id: Build_and_Verify
+    - name: Build and Validate
+      id: Build_and_Validate
+      template:
+        uses: Build_stage
+        ref: main

@@ -1,0 +1,8 @@
+template:
+  group:
+    steps:
+      - name: SAST+SCA
+        id: SASTSCA
+        template:
+          uses: SAST
+          ref: main

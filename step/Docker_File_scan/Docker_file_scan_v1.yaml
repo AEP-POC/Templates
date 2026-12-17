@@ -1,0 +1,19 @@
+template:
+  step:
+    run:
+      script: "set -eu\r
+
+        if [ -f Dockerfile ]; then\r
+
+        \  hadolint Dockerfile\r
+
+        elif [ -f Containerfile ]; then\r
+
+        \  hadolint Containerfile\r
+
+        else\r
+
+        \  echo \"No Dockerfile or Containerfile found in repository root; will
+        generate fallback Dockerfile during build.\"\r
+
+        fi"
